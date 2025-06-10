@@ -255,6 +255,7 @@ The following are the code files created by the amazing people in the community.
 <tr ><td class="file-td td_text">2241.json</td><td class="manufacturer-td td_text">DeLonghi</td><td class="models-td td_text">PAC EM77</td><td class="controller-td td_text">Broadlink</td></tr>
 <tr ><td class="file-td td_text">2242.json</td><td class="manufacturer-td td_text">DeLonghi</td><td class="models-td td_text">PAC AN140HPEW</td><td class="controller-td td_text">Broadlink</td></tr>
 <tr ><td class="file-td td_text">2243.json</td><td class="manufacturer-td td_text">DeLonghi</td><td class="models-td td_text">DL3000</td><td class="controller-td td_text">Broadlink</td></tr>
+<tr ><td class="file-td td_text">2244.json</td><td class="manufacturer-td td_text">DeLonghi</td><td class="models-td td_text">PAC EM93 Silent</td><td class="controller-td td_text">Broadlink</td></tr>
 <tr ><td class="file-td td_text">2260.json</td><td class="manufacturer-td td_text">Profio</td><td class="models-td td_text">Unknown</td><td class="controller-td td_text">Broadlink</td></tr>
 <tr ><td class="file-td td_text">2280.json</td><td class="manufacturer-td td_text">Hantech</td><td class="models-td td_text">A018-12KR2</td><td class="controller-td td_text">Broadlink</td></tr>
 <tr ><td class="file-td td_text">2281.json</td><td class="manufacturer-td td_text">Hantech</td><td class="models-td td_text">A016-09KR2/A</td><td class="controller-td td_text">Broadlink</td></tr>
