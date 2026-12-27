@@ -248,7 +248,7 @@ class SmartIRClimate(SmartIR, ClimateEntity, RestoreEntity):
         return self._precision
 
     @property
-    def temperature_unit(self):
+    def native_temperature_unit(self):
         """Return the unit of measurement."""
         return self._temperature_unit
 
@@ -263,7 +263,7 @@ class SmartIRClimate(SmartIR, ClimateEntity, RestoreEntity):
         return self._max_temperature
 
     @property
-    def target_temperature(self):
+    def native_target_temperature(self):
         """Return the temperature we try to reach."""
         if self._on_by_remote and not self._power_sensor_restore_state:
             return None
@@ -328,9 +328,15 @@ class SmartIRClimate(SmartIR, ClimateEntity, RestoreEntity):
             return self._swing_mode
 
     @property
-    def current_temperature(self):
+    def native_current_temperature(self):
         """Return the current temperature."""
         return self._current_temperature
+
+    # Home Assistant versions before 2026.11 use the legacy property names.
+    if not hasattr(ClimateEntity, "native_temperature_unit"):
+        temperature_unit = native_temperature_unit
+        target_temperature = native_target_temperature
+        current_temperature = native_current_temperature
 
     @property
     def current_humidity(self):
